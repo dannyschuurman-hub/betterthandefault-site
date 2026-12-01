@@ -28,3 +28,4 @@
 - [What a Flow State Needs (and What a Timer Cannot Give You)](https://betterthandefault.app/blog/what-flow-state-needs/)
 - [Why a Gray Phone Feels Boring (and Whether That Is the Point)](https://betterthandefault.app/blog/why-a-gray-phone-feels-boring/)
 - [Why Boredom Might Help: What the Research Does and Does Not Say](https://betterthandefault.app/blog/why-boredom-helps/)
+- [How to Set Up Scheduled Summary on iPhone](https://betterthandefault.app/blog/how-to-set-up-scheduled-summary-on-iphone/)
