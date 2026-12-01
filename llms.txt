@@ -1,7 +1,30 @@
 # Better Than Default
-> An iPhone app that helps you improve ten phone defaults, one at a time: settings and simple habits, each with an evidence label (Backed by research, Small study, Our advice, not proven). No account, no tracking, no server. Free to start, one-time purchase for the full version, no subscription. Not in the App Store yet; planned release 1 December 2026.
+> An iPhone app that helps you improve ten phone defaults, one at a time: settings and simple habits, each with an evidence label (Backed by research, Small study, Our advice, not proven). No account, no tracking, no server. Free to start, one-time purchase for the full version, no subscription. In the App Store since 1 December 2026: https://apps.apple.com/app/id6835402632
 
 - [Home (English)](https://betterthandefault.app/)
 - [Home (Nederlands)](https://betterthandefault.app/nl/)
 - [Privacy](https://betterthandefault.app/privacy/)
 - [Support](https://betterthandefault.app/support/)
+
+## Blog (sourced articles, English; Dutch summaries under /nl/blog/)
+- [Blog index](https://betterthandefault.app/blog/)
+- [The 30-Minute Focus Sprint: One Task, Then a Real Break](https://betterthandefault.app/blog/30-minute-focus-sprint/)
+- [The 30-Minute Sprint vs. Longer Blocks: What Studies on Breaks Can and Cannot Tell You](https://betterthandefault.app/blog/30-minute-sprint-vs-longer-blocks/)
+- [Attention Residue: Why Switching Tasks Leaves Your Mind Behind](https://betterthandefault.app/blog/attention-residue-task-switching/)
+- [Deep Work for Beginners: Start Smaller Than You Think](https://betterthandefault.app/blog/deep-work-for-beginners/)
+- [Doomscrolling and the Feed: What Helps and What We Cannot Say](https://betterthandefault.app/blog/doomscrolling-and-the-feed-what-research-says/)
+- [The Doomscrolling Reset in 7 Days: A Trial You Run on Yourself](https://betterthandefault.app/blog/doomscrolling-reset-7-days/)
+- [An Evening Phone Routine You Can Try](https://betterthandefault.app/blog/evening-phone-routine/)
+- [Does Grayscale on Your Phone Help? What the Research Says](https://betterthandefault.app/blog/grayscale-phone-what-research-says/)
+- [How to Set a VIP List: Let the Right People Through, Silence the Rest](https://betterthandefault.app/blog/how-to-set-a-vip-list/)
+- [Notification Batching vs. Do Not Disturb: Which One Fits You?](https://betterthandefault.app/blog/notification-batching-vs-do-not-disturb/)
+- [Notifications in Batches: What Happened When People Got Them Three Times a Day](https://betterthandefault.app/blog/notifications-in-batches/)
+- [Phone and Sleep: Charging Outside the Bedroom and Putting It Away Before Bed](https://betterthandefault.app/blog/phone-and-sleep-outside-the-bedroom/)
+- [The Phone-Free First Hour: What Is Known and What Is Just a Good Idea](https://betterthandefault.app/blog/phone-free-first-hour/)
+- [Reading vs. Scrolling: Two Kinds of Screen Time](https://betterthandefault.app/blog/reading-vs-scrolling/)
+- [Screen Time Limits: What the Trials Found](https://betterthandefault.app/blog/screen-time-limits-that-work/)
+- [Single-Tasking in Practice: One Thing on the Screen, One Thing in Your Head](https://betterthandefault.app/blog/single-tasking-in-practice/)
+- [What "Flow State" Actually Means (and What a Timer Cannot Do)](https://betterthandefault.app/blog/what-flow-state-actually-means/)
+- [What a Flow State Needs (and What a Timer Cannot Give You)](https://betterthandefault.app/blog/what-flow-state-needs/)
+- [Why a Gray Phone Feels Boring (and Whether That Is the Point)](https://betterthandefault.app/blog/why-a-gray-phone-feels-boring/)
+- [Why Boredom Might Help: What the Research Does and Does Not Say](https://betterthandefault.app/blog/why-boredom-helps/)

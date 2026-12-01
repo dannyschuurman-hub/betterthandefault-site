@@ -81,13 +81,19 @@ h3{font-size:var(--t-h3);line-height:1.12;letter-spacing:-.02em;text-wrap:balanc
 .hero-side{max-width:19em;text-align:right;font-size:var(--t-small);line-height:1.4;color:#DDD8D2}
 .live .hero-foot{position:absolute;left:0;right:0;bottom:clamp(14px,2.4svh,28px);margin-bottom:0}
 
-/* the orange path: ten dots */
-.trail{display:none;--gap:clamp(24px,3vw,44px);position:absolute;left:0;right:0;bottom:0;height:clamp(52px,5.4vw,80px);z-index:-1;pointer-events:none}
-.trail svg{display:none}
-.trail path{fill:none;stroke:rgba(255,255,255,.28);stroke-width:1.5;vector-effect:non-scaling-stroke}
-.trail .d{position:absolute;top:50%;width:clamp(12px,1.1vw,16px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:var(--orange);border:2.5px solid var(--orange);transition:background .5s var(--ease),transform .5s var(--ease),border-color .5s}
-.d1{left:calc(50% + -4.5*var(--gap))}.d2{left:calc(50% + -3.5*var(--gap))}.d3{left:calc(50% + -2.5*var(--gap))}.d4{left:calc(50% + -1.5*var(--gap))}.d5{left:calc(50% + -0.5*var(--gap))}.d6{left:calc(50% + 0.5*var(--gap))}.d7{left:calc(50% + 1.5*var(--gap))}.d8{left:calc(50% + 2.5*var(--gap))}.d9{left:calc(50% + 3.5*var(--gap))}.d10{left:calc(50% + 4.5*var(--gap))}
-.trail .d.better{background:var(--ink);border-color:#fff;transform:translate(-50%,-50%) scale(1.12)}
+/* ten switches, the same switch as the app icon: orange = still the default, a quiet grey switch = made better. The row flips one by one as you scroll.
+   Only where the phone leaves room on both sides (wide, landscape, not too short). */
+.trail{display:none;--sh:clamp(20px,3.2svh,32px);--pitch:calc(var(--sh)*1.4);--y0:calc(50svh + clamp(80px,12.5svh,110px));--phw:calc(min(40svh,320px)*1.07);position:absolute;inset:0;z-index:-1;pointer-events:none}
+@media (min-width:1001px) and (min-aspect-ratio:1/1) and (min-height:640px){.live .trail{display:block}}
+.trail .row{position:absolute;display:flex;align-items:center;gap:calc(var(--sh)*.45);top:calc(var(--y0) + var(--k)*var(--pitch));font:600 clamp(12px,.95vw,15px)/1.15 var(--sans);color:#CFCAC4;transition:color .5s var(--ease)}
+.trail .row.better{color:#8E8A84}
+.trail .sw{flex:none;width:calc(var(--sh)*1.7);height:var(--sh);border-radius:99px;background:var(--orange);position:relative;transition:background .5s var(--ease)}
+.trail .sw::after{content:"";position:absolute;top:calc(var(--sh)*.09);left:calc(var(--sh)*.8);width:calc(var(--sh)*.82);height:calc(var(--sh)*.82);border-radius:50%;background:#fff;transition:left .5s var(--ease)}
+.trail .better .sw{background:rgba(255,255,255,.16)}
+.trail .better .sw::after{left:calc(var(--sh)*.09)}
+.trail .r1,.trail .r2,.trail .r3,.trail .r4,.trail .r5{left:clamp(40px,6vw,110px);max-width:calc(50vw - var(--phw)/2 - clamp(40px,6vw,110px) - 24px)}
+.trail .r6,.trail .r7,.trail .r8,.trail .r9,.trail .r10{left:calc(50vw + var(--phw)/2 + clamp(24px,3.5vw,64px));max-width:calc(50vw - var(--phw)/2 - clamp(24px,3.5vw,64px) - 96px)}
+.trail .r1{--k:0}.trail .r2{--k:1}.trail .r3{--k:2}.trail .r4{--k:3}.trail .r5{--k:4}.trail .r6{--k:0}.trail .r7{--k:1}.trail .r8{--k:2}.trail .r9{--k:3}.trail .r10{--k:4}
 
 /* Phones: real photographs of a blank-screen phone (assets/src-phones), our screens warped in, glass sheen kept. Cut out, so the section shows through. */
 .phone{--pw:min(300px,64vw);position:relative;flex:none;height:calc(var(--pw)*2.1);width:auto;aspect-ratio:var(--ar)}
@@ -323,7 +329,7 @@ body:not(.home) footer a{display:inline-flex;align-items:center;min-height:44px}
   html{scroll-behavior:auto}
   .rv,.live .rv,.stg>*,.live .stg>*,.live .rise>*{opacity:1!important;transform:none!important;transition:none!important}
   .live .ring10 i{background:transparent;border-color:#F3F1EE;transition:none}
-  .phone img,.trail .d,.cap,.step,.faq details,.faq summary::after{transition:none}
+  .phone img,.trail .sw,.trail .sw::after,.trail .row,.cap,.step,.faq details,.faq summary::after{transition:none}
 }
 .top .brand{min-height:44px}
 
@@ -360,3 +366,15 @@ body:not(.home) .wl-hp{margin:0;max-width:none}
 body:not(.home) .wl p{margin:0}
 @media (max-width:480px){.wl button{flex:1 1 100%}}
 @media (max-width:520px){.top .pillbtn{display:none}}
+
+/* unslop 25-11: no card grids; ruled rows and open columns instead */
+.pp{--rule:rgba(28,28,29,.16)}
+.dk{--rule:rgba(243,241,238,.16)}
+.trio{gap:0;border-bottom:1px solid var(--rule)}
+.trio .row{background:none;border-radius:0;border-top:1px solid var(--rule);padding:clamp(18px,2.4vw,34px) 0}
+.ten{display:block;counter-reset:n;max-width:980px;margin-top:clamp(28px,5vw,64px);border-bottom:1px solid var(--rule)}
+.ten li{counter-increment:n;display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;align-items:center;gap:clamp(10px,2vw,28px);padding:clamp(14px,1.7vw,22px) 0;background:none;border-radius:0;border-top:1px solid var(--rule)}
+.ten li::before{content:counter(n,decimal-leading-zero);font:600 14px/1 var(--sans);color:var(--mist);letter-spacing:.04em}
+@media (max-width:640px){.ten li{grid-template-columns:2em minmax(0,1fr);row-gap:10px}.ten li .lab{grid-column:2}}
+.evi{background:none;border-radius:0;padding:clamp(20px,2.4vw,32px) 0 0;border-top:1px solid var(--rule);margin-bottom:clamp(28px,4vw,56px)}
+.callout{border-radius:8px}
