@@ -3,6 +3,8 @@
 // Stores only: email, language, timestamp, a consent-text version and an unsubscribe token. No IP address is stored.
 
 const CONSENT_VERSION = '2411-v1';
+// Sign-up closed on 1 December 2026 (app is in the App Store). Unsubscribe (GET) keeps working; stored addresses stay.
+const SIGNUPS_OPEN = false;
 const MAX_PER_HOUR_PER_IP = 5;      // sign-up attempts per IP per hour
 const MAX_PER_HOUR_TOTAL = 200;     // global brake against scripted floods (KV is eventually consistent, so this is approximate)
 const EMAIL_RE = /^[^\s@<>()[\]\\,;:"]+@[^\s@<>()[\]\\,;:"]+\.[^\s@<>()[\]\\,;:"]{2,}$/;
@@ -21,6 +23,8 @@ async function bump(kv, key, limit) {
 }
 
 export async function onRequestPost({ request, env }) {
+  if (!SIGNUPS_OPEN) return json({ ok: false, error: 'closed' }, 410);
+
   const url = new URL(request.url);
   const wantsHtml = (request.headers.get('accept') || '').includes('text/html') && !(request.headers.get('content-type') || '').includes('json');
   const fail = (error, status, lang) =>

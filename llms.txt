@@ -5,6 +5,28 @@
 - [Home (Nederlands)](https://betterthandefault.app/nl/)
 - [Privacy](https://betterthandefault.app/privacy/)
 - [Support](https://betterthandefault.app/support/)
+- [Download](https://betterthandefault.app/download/)
+
+## Facts
+- Platform: iPhone with iOS 17 or later. The app is in English.
+- Free: six of the ten defaults, the sprint timer and daily tasks.
+- Full version: all ten defaults with a one-time purchase, no subscription, Family Sharing supported.
+- Privacy: the app has no account, tracking or server. What you enter stays on your iPhone.
+- The app cannot change iPhone settings and does not block apps. It shows you the steps.
+- Not medical advice.
+- App Store: https://apps.apple.com/app/id6835402632
+
+## The ten defaults
+- Make your screen gray (Backed by research, free)
+- Notifications only from people (Our advice, not proven, free)
+- The rest, three times a day (Backed by research, free)
+- A daily limit on social apps (Backed by research, full version)
+- Real breaks, not scrolling (Small study, free)
+- Only VIPs can reach you (Our advice, not proven, free)
+- Move short video off your home screen (Our advice, not proven, free)
+- Phone away 30 minutes before bed (Small study, full version)
+- Charge your phone outside the bedroom (Our advice, not proven, full version)
+- Out of sight while you focus (Our advice, not proven, full version)
 
 ## Blog (sourced articles, English; Dutch summaries under /nl/blog/)
 - [Blog index](https://betterthandefault.app/blog/)
